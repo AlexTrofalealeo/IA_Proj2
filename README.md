@@ -21,4 +21,6 @@ pip install -U matplotlib
 ```
 pip install seaborn
 ```
-
+```
+pip install imbalanced-learn
+```
